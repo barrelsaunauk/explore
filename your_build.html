@@ -1,418 +1,320 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta name="robots" content="noindex, nofollow">
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Your Build Estimate | Barrel Sauna UK</title>
+<meta name="description" content="Your Barrel Sauna UK estimate: what happens next, how the deposit works and how your build arrives.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;1,400;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <style>
+/* ===== Design system v12 ===== */
 :root{
-  --ground:#16261C;--deep:#1F3D28;--forest:#2B5336;--mid:#417C51;--sage:#50795F;--sagepale:#8fae86;
-  --honey:#C08B41;--honeylight:#D6A868;--tint:#dbe7dd;--blush:#F6E2DD;--apricot:#FCE6D0;--baby:#DDEBF6;--tint2:#eef4ef;--wa:#31D24F;
-  --cdn:"https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/";
+  --ground:#0B2E27; --header:#0E4722;
+  --gold:#C9A23F; --gold-pale:#F3DFA0; --gold-dark:#8A6A1C; --gold-wash:rgba(201,162,63,0.14);
+  --cream-light:#FAF8F3; --cream:#F2EEE4; --cream-deep:#EDE6D3;
+  --ink:#2E2E29; --ink-muted:#5A554B; --mist:#D5E0DA;
+  --serif:'Crimson Pro',Georgia,serif; --sans:'Lato',Arial,sans-serif;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Poppins',Arial,sans-serif;font-weight:400;color:var(--ground);background:#fff;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-section{padding:56px 0}
-.white{background:#fff}
-.photo-band{position:relative;background:linear-gradient(rgba(22,38,28,.78),rgba(22,38,28,.88)),url("https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0f664ea183e872a18be6.png") center/cover no-repeat}
-.dark{background:var(--ground);color:#fff}
-.tintband{background:linear-gradient(180deg,var(--tint2),#fff)}
-.kicker{font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--honey);margin-bottom:12px}
-.dark .kicker{color:var(--honeylight)}
-h1,h2,h3{font-weight:600;line-height:1.15}
-h2{font-size:clamp(27px,6vw,40px);margin-bottom:12px;letter-spacing:-.01em;color:var(--deep)}
-.dark h2{color:#fff}
-h2 .acc,h1 .acc{color:var(--honey)}
-.dark h2 .acc,.hero h1 .acc{color:var(--honeylight)}
-h3{font-size:18px;margin-bottom:6px}
-.lead{font-size:16.5px;max-width:640px;margin-bottom:22px}
-.dark .lead,.dark p{color:rgba(255,255,255,.86)}
-.center{text-align:center}
-.center .lead{margin-left:auto;margin-right:auto}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{font-family:var(--sans);font-size:18px;line-height:1.7;color:var(--ink);background:#FFFFFF;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%;}
+a{color:inherit;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px;}
+.sec{padding:96px 0;}
+.head{max-width:720px;margin:0 auto 56px;text-align:center;}
+.kicker{font-size:13px;line-height:1.5;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:14px;}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ground);}
+h2{font-size:clamp(38px,5vw,56px);line-height:1.1;margin-bottom:20px;}
+h2 em{font-style:italic;color:var(--gold-dark);}
+h3{font-size:26px;line-height:1.2;}
+.dark{color:var(--mist);}
+.dark h1,.dark h2,.dark h3{color:#FFFFFF;}
+.dark h1 em,.dark h2 em{color:var(--gold-pale);}
+.dark .kicker{color:var(--gold);}
+/* Buttons */
+.btn{display:inline-block;font-family:var(--sans);font-size:13px;line-height:1.4;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;text-decoration:none;text-align:center;padding:17px 26px;border-radius:1px;border:1px solid var(--gold);background:var(--gold);color:var(--ground);cursor:pointer;transition:background .2s,border-color .2s;}
+.btn:hover{background:var(--gold-pale);border-color:var(--gold-pale);}
+.btn.cream{background:var(--cream);border-color:var(--cream);}
+.btn.cream:hover{background:#FFFFFF;border-color:#FFFFFF;}
+.btn.ghost{background:none;color:var(--gold-pale);}
+.btn.ghost:hover{background:var(--gold-wash);border-color:var(--gold-pale);}
+.btn[disabled]{opacity:.6;cursor:default;}
+.btns{display:flex;flex-wrap:wrap;gap:12px;}
+/* Header */
+.top{background:var(--header);}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;min-height:92px;max-width:1320px;}
+.call{text-decoration:none;color:#FFFFFF;justify-self:start;}
+.call span{display:block;font-size:11px;line-height:1.5;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);}
+.call b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;white-space:nowrap;}
+.logo{display:block;width:112px;height:84px;overflow:hidden;}
+.logo img{width:112px;height:112px;margin-top:-8px;max-width:none;}
+.top .btns{justify-content:flex-end;flex-wrap:nowrap;}
+.top .btn{padding:13px 18px;font-size:12px;white-space:nowrap;}
+.point{border-top:1px solid var(--gold);padding-top:24px;}
+.point h3{margin-bottom:12px;}
+.point p{font-size:17px;}
+[hidden]{display:none !important;}
+.close{padding:64px 0 56px;}
+.close p.sign{font-family:var(--serif);font-size:28px;line-height:1.3;color:var(--ground);}
+.sigimg{width:100%;height:auto;}
+@media(max-width:1000px){
+  .top .wrap{grid-template-columns:auto 1fr;}
+  .top .call{display:none;}
+}
+@media(max-width:760px){
+  body{font-size:17px;}
+  .wrap{padding:0 22px;}
+  .sec{padding:68px 0;}
+  .head{margin-bottom:40px;}
+  .top .wrap{min-height:76px;gap:10px;}
+  .logo{width:88px;height:66px;} .logo img{width:88px;height:88px;margin-top:-6px;}
+  .top .btn{padding:12px 13px;font-size:11px;letter-spacing:0.1em;}
+  .top .btn.ghost{display:none;}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.btn{transition:none;}}
+.fine{font-size:15px;line-height:1.7;color:var(--ink-muted);}
+.list{list-style:none;}
+.list li{border-top:1px solid var(--cream-deep);padding:12px 0;font-size:17px;line-height:1.55;}
+.duo{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center;}
+.duo .head{margin:0 0 28px;text-align:left;}
+figcaption{font-size:13px;line-height:1.5;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-dark);text-align:center;padding-top:12px;}
+@media(max-width:1000px){
+  .duo{grid-template-columns:1fr;gap:44px;}
+}
+@media(max-width:760px){
+  .hero .btn{width:100%;}
+}
 
-/* HERO */
-.hero{position:relative;min-height:92vh;min-height:92svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:0;background:var(--ground) url("https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0f664ea183e872a18be6.png") center/cover no-repeat}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,38,28,.45) 0%,rgba(22,38,28,.55) 45%,rgba(22,38,28,.92) 100%)}
-.hero .inner{position:relative;z-index:2;padding:0 22px 40px;max-width:1040px;margin:0 auto;width:100%}
-.hero h1{font-size:clamp(34px,8.6vw,62px);margin-bottom:18px;max-width:760px}
-.hero p{font-size:17px;max-width:560px;color:rgba(255,255,255,.9);margin-bottom:28px}
-.scrollcue{display:inline-flex;flex-direction:column;align-items:center;gap:8px;margin-top:26px;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:rgba(255,255,255,.85)}
-.scrollcue svg{width:40px;height:40px;animation:bob 1.8s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
-
-/* BUTTONS */
-.btn{display:inline-flex;align-items:center;gap:10px;font-family:inherit;font-weight:600;font-size:16px;text-decoration:none;padding:16px 30px;border-radius:999px;background:var(--honey);color:#fff;border:2px solid var(--honey);transition:transform .2s,box-shadow .2s;cursor:pointer}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,61,40,.25)}
-.btn.green{background:var(--deep);border-color:var(--deep)}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
-.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
-.btn svg{width:18px;height:18px;flex:none}
-
-/* CTA WITH HELPER */
-.cta{display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:40px}
-.cta.left{align-items:flex-start;text-align:left}
-.helper{font-family:'Caveat',cursive;font-size:25px;line-height:1.1;color:var(--honey);display:flex;align-items:flex-end;gap:8px;margin-bottom:20px;transform:rotate(-2deg)}
-.dark .helper{color:var(--apricot)}
-.qbox .helper{color:var(--honey)}
-.helper svg{width:50px;height:44px;flex:none;animation:nudge 1.6s ease-in-out infinite}
-@keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,6px)}}
-.cta .btn{position:relative}
-.cta .btn::before{content:"";position:absolute;inset:-6px;border-radius:999px;border:2px solid currentColor;opacity:0;animation:ring 2.4s ease-out infinite}
-.cta .btn.honeyring::before{border-color:var(--honey)}
-@keyframes ring{0%{opacity:.55;transform:scale(.96)}80%,100%{opacity:0;transform:scale(1.12)}}
-.cta small{display:block;margin-top:12px;font-size:13px;opacity:.75}
-
-/* CARDS */
-.grid3{display:grid;gap:18px;grid-template-columns:1fr}
-@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
-.lift{background:#fff;border-radius:18px;padding:26px 22px;box-shadow:0 8px 30px rgba(22,38,28,.09)}
-.glass{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px 22px}
-.pastel{border-radius:20px;padding:26px 22px;color:var(--ground)}
-.pastel p{color:var(--ground)!important}
-.pastel h3{color:var(--deep)}
-.p1{background:var(--blush)}.p2{background:var(--apricot)}.p3{background:var(--baby)}
-.emo{font-size:38px;line-height:1;margin-bottom:14px}
-.grid3{align-items:stretch}
-.disc{width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:14px}
-.p1 .disc,.p2 .disc,.p3 .disc{background:rgba(255,255,255,.75)}
-.num{width:38px;height:38px;border-radius:50%;background:var(--honey);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
-.note{margin-top:28px;font-size:15px;max-width:640px}
-
-/* VIDEO POSTERS */
-.poster{position:relative;display:block;width:100%;border-radius:18px;overflow:hidden;cursor:pointer;border:0;padding:0;background:var(--deep);box-shadow:0 10px 30px rgba(22,38,28,.18)}
-.poster{aspect-ratio:16/10;max-width:760px;margin-left:auto;margin-right:auto}
-.poster img{width:100%;height:100%;object-fit:cover}
-.grid3 .poster{aspect-ratio:4/5}
-.poster .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,38,28,0) 45%,rgba(22,38,28,.75))}
-.poster .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;transition:transform .2s}
-.poster:hover .play{transform:translate(-50%,-50%) scale(1.08)}
-.poster .play::after{content:"";border-left:20px solid var(--deep);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
-.poster .label{position:absolute;left:18px;right:18px;bottom:16px;line-height:1.3;color:#fff;font-weight:600;font-size:14px;text-align:left}
-.poster .label span{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--honeylight);margin-bottom:2px}
-.narrow{max-width:760px;margin:0 auto}
-
-/* BADGES */
-.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;justify-content:center}
-.badge{font-size:13px;font-weight:600;padding:9px 16px;border-radius:999px;color:var(--ground)}
-.badge:nth-child(1){background:var(--blush)}.badge:nth-child(2){background:var(--apricot)}.badge:nth-child(3){background:var(--baby)}
-
-/* REVIEWS */
-.google{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 18px 8px 10px;box-shadow:0 6px 20px rgba(22,38,28,.1);margin-bottom:26px;font-size:14px;font-weight:600}
-.google svg{width:26px;height:26px}
-.stars{color:#FBBC04;letter-spacing:2px;font-size:17px}
-.quote p{font-size:15.5px;margin:10px 0 16px}
-.quote .who{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sage)}
-.wide-photo{margin-top:34px;border-radius:18px;overflow:hidden}
-.wide-photo img{width:100%;height:auto}
-
-/* RANGE CARDS */
-.range{display:grid;gap:16px;grid-template-columns:repeat(2,1fr);align-items:start}
-@media(min-width:760px){.range{grid-template-columns:repeat(4,1fr)}}
-.rcard{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 26px rgba(22,38,28,.1)}
-.rcard img{width:100%;height:auto}
-.rcard .tab{background:var(--deep);border-top:3px solid var(--honey);color:#fff;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:11px 12px;text-align:center}
-
-/* TRACKER */
-.tracker{display:flex;align-items:flex-start;justify-content:center;gap:0;margin:0 auto 46px;max-width:560px}
-.tstep{flex:1;text-align:center;position:relative}
-.tstep .dot{width:56px;height:56px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:24px;background:var(--baby);border:2px solid #fff;position:relative;z-index:2}
-.tstep.on .dot{background:var(--apricot);border-color:var(--honey);box-shadow:0 0 0 6px rgba(192,139,65,.18)}
-.tstep:not(:last-child)::after{content:"";position:absolute;top:26px;left:calc(50% + 30px);right:calc(-50% + 30px);height:2px;background:var(--tint)}
-.tstep b{display:block;font-size:13.5px;line-height:1.3}
-.tstep span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--honey);font-weight:600}
-
-/* DEPOSIT */
-.deposit{max-width:680px;margin:0 auto;text-align:center}
-.deposit .fine{font-size:14px;margin-top:18px;color:var(--sage)}
-.talk{margin-top:22px;font-size:15px}
-.talk a{color:var(--deep);font-weight:600}
-
-/* QUESTIONS */
-.qbox{background:#fff;border-radius:22px;padding:38px 24px;box-shadow:0 10px 34px rgba(22,38,28,.08);max-width:760px;margin:0 auto;text-align:center}
-.qbtns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
-.contacts{margin-top:20px;font-size:15px}
-.contacts a{font-weight:600;text-decoration:none;color:var(--deep)}
-.signoff{margin-top:26px;font-weight:600;color:var(--deep)}
-
-/* SIGNATURE */
-.signature{display:block;width:100%}
-.signature img{width:100%;height:auto}
-
-/* LIGHTBOX */
-.lb{position:fixed;inset:0;background:rgba(10,18,13,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:18px}
-.lb.open{display:flex}
-.lb video{width:100%;max-width:960px;max-height:86vh;border-radius:12px;background:#000}
-.lb button{position:absolute;top:14px;right:16px;background:#fff;border:0;width:42px;height:42px;border-radius:50%;font-size:22px;font-weight:600;cursor:pointer;color:var(--deep)}
-
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.helper svg,.cta .btn::before,.scrollcue::after{animation:none}.reveal{opacity:1;transform:none}}
-
-section.photo-band{background:linear-gradient(rgba(22,38,28,.72),rgba(22,38,28,.86)),url("https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0f664ea183e872a18be6.png") center/cover no-repeat}
-.rcard img{aspect-ratio:1/1;object-fit:cover}
-.poster{margin-left:0;margin-right:0}
-.narrow{margin-left:0!important;margin-right:0!important}
-.dark .qbox p,.qbox .signoff{color:var(--ground)}
-.qbox .signoff{color:var(--deep)}
+/* ===== This page ===== */
+.ground{background:var(--ground);} .pale{background:var(--cream-light);}
+.head.left{margin:0 0 24px;text-align:left;} .more{margin-top:16px;} .mid{justify-content:center;margin-top:52px;}
+.hero{position:relative;display:flex;align-items:flex-end;min-height:min(86vh,820px);overflow:hidden;background:var(--ground);}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,46,39,.35),rgba(11,46,39,.60) 45%,rgba(11,46,39,.92));}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:72px;}
+.hero h1{font-size:clamp(44px,6.4vw,78px);line-height:1.05;max-width:900px;margin-bottom:20px;}
+.hero .kicker,.visit .kicker{color:var(--gold-pale);}
+.hero .lead{font-size:20px;color:#FFFFFF;max-width:600px;margin-bottom:32px;}
+.pause{position:absolute;right:20px;bottom:16px;z-index:2;min-height:44px;padding:0 12px;border:0;background:none;color:#FFFFFF;font:400 14px var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer;}
+.steps4{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;}
+.steps4 li{border-top:1px solid var(--gold);padding-top:18px;font-size:17px;} .steps4 h3{margin-bottom:8px;}
+.steps4 .on{border-top:4px solid var(--gold);padding-top:15px;}
+.n,.here{display:flex;align-items:center;height:48px;margin-bottom:8px;color:var(--gold-dark);}
+.n{font-family:var(--serif);font-size:42px;} .here{font-size:13px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;}
+.dep{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center;}
+.num{font-family:var(--serif);font-size:84px;line-height:1;color:var(--ground);margin-bottom:28px;font-variant-numeric:lining-nums;}
+.dep .list li{padding:18px 0;border-top-color:var(--gold);} .dep .list b{color:var(--ground);}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;}
+.change{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:56px;background:var(--cream);padding:26px 32px;} .change p{font-family:var(--serif);font-size:26px;line-height:1.25;color:var(--ground);}
+.btn.line{background:none;color:var(--ground);} .btn.line:hover{background:var(--gold-wash);}
+.vid{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;}
+.vid img{width:100%;height:auto;} .vid span{display:block;border-top:3px solid var(--gold);padding-top:14px;font-family:var(--serif);font-size:24px;line-height:1.2;color:var(--ground);} .dark .vid span{color:#FFFFFF;}
+.vid small{display:block;font:700 13px/1.6 var(--sans);letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-dark);} .dark .vid small{color:var(--gold);} .vid:hover img{opacity:.92;}
+.mix{display:grid;grid-template-columns:1.54fr .8fr .8fr;gap:24px;align-items:start;}
+.rev{background:#FFFFFF;border-top:3px solid var(--gold);padding:28px;} .rev blockquote{margin:10px 0 18px;} .rev figcaption{text-align:left;padding:0;} .stars{color:var(--gold);font-size:20px;line-height:1.2;letter-spacing:3px;}
+.photo{width:100%;aspect-ratio:16/9;object-fit:cover;margin-top:40px;}
+.visit{background:linear-gradient(rgba(11,46,39,.80),rgba(11,46,39,.88)),url('https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0f664ea183e872a18be6.png') center/cover var(--ground);}
+.tallv{grid-template-columns:400px minmax(0,1fr);} .tallv .point+.point{margin-top:26px;}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:64px;}
+.rcard{text-decoration:none;} .rcard img{width:100%;aspect-ratio:1;object-fit:cover;} .rcard b{display:block;border-top:1px solid var(--gold);margin-top:14px;padding-top:10px;font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.2;color:var(--ground);} .rcard:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;}
+.ends{background:var(--ground);}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.path{display:flex;flex-direction:column;background:#FFFFFF;border-top:3px solid var(--gold);padding:32px 28px;color:var(--ink);}
+.dark .path h3{color:var(--ground);font-size:30px;margin-bottom:8px;} .dark .path .kicker{color:var(--gold-dark);margin-bottom:6px;} .path p{font-size:17px;} .path .grow{flex:1;margin-bottom:24px;}
+#lb{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;margin:auto;color:#FFFFFF;} #lb::backdrop{background:rgba(11,46,39,.95);}
+#lb video{display:block;max-width:94vw;max-height:80vh;background:#000;} #lb .btn{display:block;margin:0 0 10px auto;} #lb p{padding:14px 0;}
+@media(max-width:1000px){
+  .steps4,.quad{grid-template-columns:1fr 1fr;} .dep,.paths{grid-template-columns:1fr;} .dep{gap:36px;} .trio{gap:28px;}
+  .tallv{grid-template-columns:minmax(0,1fr);} .tallv .vid{max-width:400px;margin:0 auto;}
+}
+@media(max-width:760px){
+  .trio,.steps4{grid-template-columns:1fr;} .steps4{gap:26px;} .btns .btn,.change .btn{width:100%;} .top .btns .btn{width:auto;}
+  .hero{min-height:min(88vh,720px);} .hero .wrap{padding-bottom:76px;}
+  .mix{grid-template-columns:1fr 1fr;gap:24px 16px;} .mix .landscape{grid-column:1/-1;} .mix .vid span{font-size:20px;}
+  .quad{gap:24px 16px;} .rcard b{font-size:20px;} .num{font-size:68px;} .change{padding:24px 20px;} .photo{aspect-ratio:4/3;}
+}
 </style>
 </head>
 <body>
-
-<!-- 1 HERO -->
-<header class="hero">
-  <video autoplay muted loop playsinline preload="auto" poster="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0f664ea183e872a18be6.png">
-    <source src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a8133a3cf50f900f20d70d5.mp4" type="video/mp4">
-  </video>
-  <div class="veil"></div>
-  <div class="inner">
-    <div class="kicker" style="color:var(--honeylight)">Your Build Estimate</div>
-    <h1>Built by hand in Wales, made to last a <span class="acc">lifetime</span></h1>
-    <p>Thank you for talking your build through with us. Your estimate is in your email, and this page walks you through everything that comes with it.</p>
-    <a class="btn" href="#deposit">Secure your build</a><br>
-    <a class="scrollcue" href="#notkit">Scroll to explore<svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" fill="rgba(255,255,255,.14)"/><path d="M12 16l8 9 8-9" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<header class="top">
+  <div class="wrap">
+    <a class="call" href="tel:+442920676731"><span>Call us</span><b>029 2067 6731</b></a>
+    <a class="logo" href="https://www.barrelsaunauk.com"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a159cbca7ceea4e5718f77f.png" width="112" height="112" alt="Barrel Sauna UK home"></a>
+    <div class="btns">
+      <a class="btn" href="#next">Secure your build</a>
+      <a class="btn ghost" href="https://www.barrelsaunauk.com/enquiries#call">Book a call back</a>
+    </div>
   </div>
 </header>
 
-<!-- 2 NOT A KIT -->
-<section class="white" id="notkit">
-  <div class="wrap reveal">
-    <div class="kicker">Made in our workshop</div>
-    <h2>Not a kit. <span class="acc">Handmade</span> from the ground up</h2>
-    <p class="lead">We are a family run business. We hand build in our workshop down in Wales, and our products are built to last a lifetime.</p>
-    <p class="lead">We are not a kit sauna company that imports standard units. Every build leaves our workshop made to order, right down to our purpose built trailers, and everything you need to enjoy it from the very first evening is in your estimate.</p>
-    <div class="cta left">
-      <div class="helper">Picture yours before it's built
-        <svg viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7c15-1 25 7 27 24"/><path d="M23 25l10 11 9-13"/></svg>
-      </div>
-      <a class="btn green" href="https://www.barrelsaunauk.com/design-your-build">Design your build
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<main>
+<!-- HERO: the video loops with no sound. The photo shows while it loads. -->
+<section class="hero dark">
+  <video id="hv" muted loop playsinline preload="none" poster="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0f664ea183e872a18be6.png" aria-hidden="true" tabindex="-1" data-src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a8133a3cf50f900f20d70d5.mp4"></video>
+  <div class="wrap">
+    <p class="kicker">Your build estimate</p>
+    <h1>Built by hand in Wales, <em>made to order for you</em></h1>
+    <p class="lead">Thank you for talking your build through with us. Your estimate is in your email, and this page shows you what happens from here.</p>
+    <div class="btns"><a class="btn" href="#next">See what happens next</a><a class="btn cream" href="https://www.barrelsaunauk.com/enquiries#call">Book a call back</a></div>
+  </div>
+  <button id="hp" class="pause" hidden>Pause video</button>
+</section>
+
+<!-- WHAT HAPPENS NEXT -->
+<section class="sec" id="next">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Where you are now</p><h2>What happens <em>next</em></h2></div>
+    <ol class="steps4">
+      <li class="on"><span class="here">You are here</span><h3>Estimate received</h3><p>Everything we agreed, priced line by line. Take your time going through it.</p></li>
+      <li><span class="n" aria-hidden="true">2</span><h3>Pay your £500 deposit</h3><p>This gets you next in line and holds your place for 72 hours.</p></li>
+      <li><span class="n" aria-hidden="true">3</span><h3>Agree the details</h3><p>We confirm the final spec with you and send your invoice, with the £500 taken off.</p></li>
+      <li><span class="n" aria-hidden="true">4</span><h3>We build it</h3><p>Once your invoice is paid in full, your build goes ahead and we give you an installation window.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- DEPOSIT -->
+<section class="sec pale" id="deposit">
+  <div class="wrap dep">
+    <div>
+      <p class="kicker">Ready to move forward?</p>
+      <h2>Secure your place <em>in the queue</em></h2>
+      <p class="num">£500</p>
+      <div class="btns"><a class="btn" href="https://www.barrelsaunauk.com/secure-your-build">Pay your £500 deposit</a></div>
+      <p class="fine more">Please read our <a href="https://www.barrelsaunauk.com/deposit-terms">deposit terms</a> before you pay.</p>
+    </div>
+    <ul class="list">
+      <li><b>It comes off your invoice in full.</b> It is not an extra charge.</li>
+      <li><b>It holds your place for 72 hours</b> while we confirm the final details with you. If your invoice isn't paid in that time, we may release your place, but your £500 stays on your account.</li>
+      <li><b>It is non-refundable,</b> even if you change your mind. It pays for our time on your build, including design renders and your proposal.</li>
+      <li><b>Prices are plus VAT.</b> Delivery and installation is on its own line, under your build price.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CHECK FIRST -->
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Before you pay</p><h2>Check it&#39;s <em>all there</em></h2><p>We build exactly what is on your invoice, so now is the time to ask. Unless they are listed on your estimate, these are for you to arrange.</p></div>
+    <div class="trio"><div class="point"><h3>Electrician</h3><p>We do not carry out electrical work. Book your own qualified electrician for after your build is finished.</p></div><div class="point"><h3>Base</h3><p>Your build needs a firm, level base, such as a patio, concrete or decking made to take the weight.</p></div><div class="point"><h3>Crane</h3><p>If your build arrives finished and needs lifting off the trailer, crane hire is separate.</p></div></div>
+    <div class="change"><p>Something not clear, or want to change it?</p><a class="btn line" href="https://www.barrelsaunauk.com/enquiries#call">Book a call back</a></div>
+  </div>
+</section>
+
+<!-- NOT A KIT -->
+<section class="sec dark ground">
+  <div class="wrap duo">
+    <div><div class="head left"><p class="kicker">Made in our workshop</p><h2>Not a kit. <em>Handmade from the ground up</em></h2></div>
+      <p>We are a Welsh family business and we build by hand in our own workshop. We do not import standard units. Every build is made to order, right down to our purpose built trailers.</p>
+      <p class="more">Here is Tim on who we are and how we build.</p>
+    </div>
+    <button class="vid" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a90bc82747464c6b3a2e03c.mp4" aria-label="Play video: Tim on who we are"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f7ad3968770b81c585767.jpg" width="1024" height="642" alt="Tim from Barrel Sauna UK, beside a barrel sauna on a trailer" loading="lazy"><span><small>Tap to watch</small>Tim on who we are</span></button>
+  </div>
+</section>
+
+<!-- INSTALLS -->
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Real gardens, real customers</p><h2>Previous installs and <em>happy clients</em></h2></div>
+    <div class="mix">
+      <button class="vid landscape" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9ccf19ff1a50b7322b5ef7.mp4" aria-label="Play video: James on site"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa04d4f9ce7949849da216e.jpg" width="1024" height="665" alt="James on site in a Barrel Sauna UK shirt" loading="lazy"><span><small>Tap to watch</small>James on site</span></button>
+      <button class="vid" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f64d8730969fc0fc199a6.mp4" aria-label="Play video: A mobile sauna handover"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f6b74bcef8b5f2c339ba7.jpg" width="819" height="1024" alt="A mobile sauna handover" loading="lazy"><span><small>Tap to watch</small>A mobile sauna handover</span></button>
+      <button class="vid" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f64d84793a2d512baa8e1.mp4" aria-label="Play video: A local client with her sauna"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f6cb7968770b81c56a8be.jpg" width="819" height="1024" alt="A local client with her sauna" loading="lazy"><span><small>Tap to watch</small>A local client with her sauna</span></button>
     </div>
   </div>
 </section>
 
-<!-- 3 SECURING YOUR BUILD -->
-<section class="dark">
-  <div class="wrap reveal">
-    <div class="kicker">The next steps</div>
-    <h2>Securing your <span class="acc">build</span></h2>
-    <p class="lead">Here is how it works from here.</p>
-    <div class="grid3">
-      <div class="pastel p1"><div class="emo">📄</div><h3>Your estimate arrives</h3><p>An itemised estimate lands in your inbox with everything we agreed, priced line by line.</p></div>
-      <div class="pastel p2"><div class="emo">💷</div><h3>A £500 deposit secures your place</h3><p>Your deposit holds your spot in the order queue. Once it is paid, we send your invoice for the full build.</p></div>
-      <div class="pastel p3"><div class="emo">🔨</div><h3>The £500 comes off your total</h3><p>That invoice is live: your deposit comes straight off the total. Nothing is paid twice.</p></div>
-    </div>
-    <p class="note">If anything in the estimate is not clear, or you want to change something before you pay the deposit, just reply to your email. We are ready to help.</p>
+<!-- REVIEWS -->
+<section class="sec pale">
+  <div class="wrap">
+    <div class="head"><p class="kicker">In their words</p><h2>What our <em>customers say</em></h2></div>
+    <div class="trio"><figure class="rev"><p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p><blockquote>So happy with our sauna from Barrel Sauna UK. It's really well made, looks great and works perfectly. Great customer service from this fantastic UK company and a brilliant sauna. Love it!</blockquote><figcaption>Gemma</figcaption></figure><figure class="rev"><p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p><blockquote>We are absolutely thrilled with it. It's beautifully made, and more importantly we have had so many compliments about how the sauna experience is, with perfect temperature and ambience.</blockquote><figcaption>Jane N., Eagle Fire and Ice</figcaption></figure><figure class="rev"><p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p><blockquote>Couldn't be happier with my sauna. From start to finish, the service was fantastic.</blockquote><figcaption>Samantha B.</figcaption></figure></div>
+    <img class="photo" src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9b307bac5d03a1095ebcb5.png" alt="Barrel Sauna UK mobile saunas at sunset in the Welsh valleys" loading="lazy">
   </div>
 </section>
 
-<!-- 4 PREVIOUS INSTALLS -->
-<section class="white">
-  <div class="wrap reveal">
-    <div class="kicker">Real gardens, real customers</div>
-    <h2>Check out some previous installs and <span class="acc">happy</span> clients</h2>
-    <div class="grid3" style="margin-top:28px">
-      <button class="poster" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9ccf19ff1a50b7322b5ef7.mp4"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa04d4f9ce7949849da216e.jpg" alt="James on an on site installation"><div class="shade"></div><div class="play"></div><div class="label"><span>Click to watch</span>James on site</div></button>
-      <button class="poster" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f64d8730969fc0fc199a6.mp4"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f6b74bcef8b5f2c339ba7.jpg" alt="A mobile sauna handover"><div class="shade"></div><div class="play"></div><div class="label"><span>Click to watch</span>A mobile sauna handover</div></button>
-      <button class="poster" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f64d84793a2d512baa8e1.mp4"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f6cb7968770b81c56a8be.jpg" alt="A local client with her sauna"><div class="shade"></div><div class="play"></div><div class="label"><span>Click to watch</span>A local client with her sauna</div></button>
-    </div>
+<!-- VISIT -->
+<section class="sec dark visit">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Visit us</p><h2>Come and see us. <em>Make a weekend of it</em></h2><p>We are in the Welsh valleys, with walking routes all around. Come and feel the quality of our builds before you decide.</p></div>
+    <div class="trio"><div class="point"><h3>Join a workshop tour</h3><p>See finished builds and talk your design through. Tours are by appointment, and we send you the address when you book.</p></div><div class="point"><h3>Stay the night</h3><p>A local glamping site has one of our saunas and one of our hot tubs. Stay over and use them in a real setting.</p></div><div class="point"><h3>Try before you decide</h3><p>Some businesses nearby use our saunas. Ask us where you can try one.</p></div></div>
+    <div class="btns mid"><a class="btn" href="https://www.barrelsaunauk.com/enquiries#tour">Book a workshop tour</a></div>
   </div>
 </section>
 
-<!-- 5 MEET TIM -->
-<section class="dark">
-  <div class="wrap reveal">
-    <div class="kicker">Who you are buying from</div>
-    <h2>Meet the <span class="acc">people</span> who you are buying from</h2>
-    <p class="lead">Here is Tim on who we are and how we build. Every sauna is handcrafted to order by the same small team.</p>
-    <div class="narrow">
-      <button class="poster" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a90bc82747464c6b3a2e03c.mp4"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9f7ad3968770b81c585767.jpg" alt="Tim from Barrel Sauna UK"><div class="shade"></div><div class="play"></div><div class="label"><span>Click to watch</span>Tim on who we are</div></button>
-    </div>
-    <div class="badges"><span class="badge">Welsh family business</span><span class="badge">Handmade to order</span><span class="badge">Built to last</span></div>
-  </div>
-</section>
-
-<!-- 6 REVIEWS -->
-<section class="white">
-  <div class="wrap reveal">
-    <div class="kicker">In their words</div>
-    <h2>What our <span class="acc">customers</span> say</h2>
-    <div class="google">
-      <svg viewBox="0 0 48 48"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-2.8-.4-4.1H24v7.8h12.1c-.2 2-1.6 5-4.6 7l7 5.5c4.2-3.9 6.6-9.6 6.6-16.2z"/><path fill="#34A853" d="M24 46c6 0 11-2 14.5-5.3l-7-5.5c-1.9 1.3-4.4 2.2-7.5 2.2-5.8 0-10.6-3.8-12.4-9.1l-7.2 5.6C7.9 41.1 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.6 28.3c-.4-1.3-.7-2.8-.7-4.3s.3-3 .7-4.3l-7.2-5.6C2.9 17.1 2 20.4 2 24s.9 6.9 2.4 9.9l7.2-5.6z"/><path fill="#EA4335" d="M24 10.6c4.1 0 6.9 1.8 8.5 3.3l6.2-6.1C34.9 4.2 30 2 24 2 15.4 2 7.9 6.9 4.4 14.1l7.2 5.6c1.8-5.3 6.6-9.1 12.4-9.1z"/></svg>
-      Google reviews <span class="stars">★★★★★</span>
-    </div>
-    <div class="grid3">
-      <div class="lift quote" style="border-top:5px solid var(--apricot)"><div class="stars">★★★★★</div><p>So happy with our sauna from Barrel Sauna UK. It's really well made, looks great and works perfectly. Great customer service from this fantastic UK company and a brilliant sauna. Love it!</p><div class="who">Gemma</div></div>
-      <div class="lift quote" style="border-top:5px solid var(--apricot)"><div class="stars">★★★★★</div><p>We are absolutely thrilled with it. It's beautifully made, and more importantly we have had so many compliments about how the sauna experience is, with perfect temperature and ambience.</p><div class="who">Jane N., Eagle Fire and Ice</div></div>
-      <div class="lift quote" style="border-top:5px solid var(--apricot)"><div class="stars">★★★★★</div><p>Couldn't be happier with my sauna. From start to finish, the service was fantastic.</p><div class="who">Samantha B.</div></div>
-    </div>
-    <div class="wide-photo"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9b307bac5d03a1095ebcb5.png" alt="Barrel Sauna UK mobile saunas at golden hour in the Welsh valleys"></div>
-    <div class="cta">
-      <div class="helper">Got questions? James loves a chat
-        <svg viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7c15-1 25 7 27 24"/><path d="M23 25l10 11 9-13"/></svg>
-      </div>
-      <a class="btn honeyring" href="https://www.barrelsaunauk.com/book-a-call-back">Book a call back
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
-      <small>No pressure, just a friendly chat about your build.</small>
+<!-- DELIVERY -->
+<section class="sec">
+  <div class="wrap duo tallv">
+    <button class="vid" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a90250060935b340b64720a.mp4" aria-label="Play video: James on how your build arrives"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa04d4f16ed327815ad526f.jpg" width="576" height="1024" alt="James explaining delivery beside a flatbed trailer" loading="lazy"><span><small>Tap to watch</small>James on how your build arrives</span></button>
+    <div><div class="head left"><p class="kicker">How your build arrives</p><h2>Delivered and installed, <em>your way</em></h2><p>We deliver and install across the UK and Ireland, whichever way suits your space.</p></div>
+      <div class="point"><h3>Fully built</h3><p>Your sauna arrives finished on a trailer, ready to be lifted into position.</p></div><div class="point"><h3>Built on site</h3><p>For tricky access or premium designs, our team carries everything in and builds it in your space.</p></div><div class="point"><h3>Mobile saunas</h3><p>Built on our own trailers, ready for events, beaches and retreats.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 7 WORKSHOP TOUR -->
-<section class="dark photo-band">
-  <div class="wrap reveal">
-    <div class="kicker">Visit us</div>
-    <h2>Come see us. Make a <span class="acc">weekend</span> of it.</h2>
-    <p class="lead">We are in the Welsh valleys, with walking routes all around. Come and feel the quality of our builds in person before you decide.</p>
-    <div class="grid3">
-      <div class="pastel p1"><div class="disc">⛺</div><h3>Stay the night</h3><p>A local glamping site has one of our saunas and one of our hot tubs. Stay over and use them in a real setting.</p></div>
-      <div class="pastel p2"><div class="disc">🔨</div><h3>Join a workshop tour</h3><p>We meet you at The Manor Barn near Blackwood, show you finished builds and talk your design through.</p></div>
-      <div class="pastel p3"><div class="disc">🧖</div><h3>Try before you decide</h3><p>Use our saunas in commercial settings nearby and get a feel for the finished thing.</p></div>
+<!-- RANGE -->
+<section class="sec pale">
+  <div class="wrap">
+    <div class="duo">
+      <div><div class="head left"><p class="kicker">Our range</p><h2>Walk the range <em>with James</em></h2><p>James at a recent expo, showing you all our different products. Everything is handmade to order by the same team.</p></div></div>
+      <button class="vid" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0fbeb81a3502a8901f0f.mp4" aria-label="Play video: James at the expo"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa05f79dd867dc12dde0e34.jpg" width="1376" height="768" alt="Our stand at a recent expo with saunas, hot tubs and a grill cabin" loading="lazy"><span><small>Tap to watch</small>James at the expo</span></button>
     </div>
-    <div class="cta">
-      <div class="helper">Seeing it in person is a game changer
-        <svg viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7c15-1 25 7 27 24"/><path d="M23 25l10 11 9-13"/></svg>
-      </div>
-      <a class="btn" href="https://www.barrelsaunauk.com/showroom-bookings">Book a workshop tour
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
+    <div class="quad"><a class="rcard" href="https://www.barrelsaunauk.com/garden-saunas"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9b2fe280583b8e7062b397.png" alt="Two barrel saunas at sunset" loading="lazy"><b>Barrel saunas</b></a><a class="rcard" href="https://www.barrelsaunauk.com/hot-tubs"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a994bc9174710d6163e3c4b.png" alt="Thermowood hot tub" loading="lazy"><b>Hot tubs</b></a><a class="rcard" href="https://www.barrelsaunauk.com/cold-plunge"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9948dc0ba3728cefed8a58.png" alt="Cold plunge tub" loading="lazy"><b>Cold plunges</b></a><a class="rcard" href="https://www.barrelsaunauk.com/mobile-saunas"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6abcacdef88ee1436cafbcda.png" alt="Mobile sauna on a trailer" loading="lazy"><b>Mobile saunas</b></a><a class="rcard" href="https://www.barrelsaunauk.com/cold-plunge"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa154a69416bfd5312819bc.jpg" alt="The Double Dipper" loading="lazy"><b>The Double Dipper</b></a><a class="rcard" href="https://www.barrelsaunauk.com/glamping-pods"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa1597bd953a0128b482fe8.jpg" alt="Glamping pod" loading="lazy"><b>Glamping pods</b></a><a class="rcard" href="https://www.barrelsaunauk.com/shepherd-huts"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9c80a3ff1a50b732255b1c.png" alt="Shepherd's hut in a meadow with a hot tub" loading="lazy"><b>Shepherd's huts</b></a><a class="rcard" href="https://www.barrelsaunauk.com/barrel-shower"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa1585dbfc1456f8c80e600.jpg" alt="Barrel shower in our workshop" loading="lazy"><b>Showers</b></a></div>
   </div>
 </section>
 
-<!-- 8 DELIVERED AND INSTALLED -->
-<section class="white">
-  <div class="wrap reveal">
-    <div class="kicker">How your build arrives</div>
-    <h2>Delivered and installed, <span class="acc">your</span> way</h2>
-    <p class="lead">We deliver and install across the UK and Ireland, whichever route suits your space. Delivery and installation is always priced on its own line, under your build price.</p>
-    <div class="narrow" style="margin-bottom:28px">
-      <button class="poster" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a90250060935b340b64720a.mp4"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa04d4f16ed327815ad526f.jpg" alt="James explaining delivery"><div class="shade"></div><div class="play"></div><div class="label"><span>Click to watch</span>James on how your build arrives</div></button>
-    </div>
-    <div class="grid3">
-      <div class="pastel p1"><div class="disc">🚚</div><h3>Fully built, lifted into place</h3><p>Your sauna arrives pre built on a trailer, ready to lift into position by crane or forklift.</p></div>
-      <div class="pastel p2"><div class="disc">🔨</div><h3>Built on site</h3><p>For tricky access or premium designs, our team builds it right there in your space.</p></div>
-      <div class="pastel p3"><div class="disc">🚐</div><h3>Mobile saunas, business ready</h3><p>Built on our own trailers with wood burners and UK made globe windows, ready for events, beaches and retreats.</p></div>
+<!-- WAYS ON -->
+<section class="sec ends dark">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Here to help</p><h2>Ready, or got <em>a question first?</em></h2><p>You can also reply to your estimate email, or call us on <a href="tel:+442920676731">029 2067 6731</a>, Monday to Friday, 9am to 6pm.</p></div>
+    <div class="paths">
+      <div class="path"><p class="kicker">Ready now</p><h3>Secure your build</h3><p class="grow">Your £500 non-refundable deposit gets you next in line and comes off your invoice.</p><a class="btn" href="https://www.barrelsaunauk.com/secure-your-build">Pay your £500 deposit</a></div>
+      <div class="path"><p class="kicker">Talk it through</p><h3>Change something?</h3><p class="grow">Pick a time that suits you and we&#39;ll go through your estimate together.</p><a class="btn line" href="https://www.barrelsaunauk.com/enquiries#call">Book a call back</a></div>
+      <div class="path"><p class="kicker">Quick question</p><h3>Message us</h3><p class="grow">Send us a WhatsApp and we&#39;ll come back to you. It is for messages only.</p><a class="btn line" href="https://wa.me/447360274142">WhatsApp us</a></div>
     </div>
   </div>
 </section>
+</main>
 
-<!-- 9 EXPO VIDEO -->
-<section class="dark">
-  <div class="wrap reveal">
-    <div class="kicker">See the range</div>
-    <h2>Walk the range with <span class="acc">James</span></h2>
-    <p class="lead">Here's James at a recent expo walking through all our different products.</p>
-    <div class="narrow">
-      <button class="poster" data-video="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9e0fbeb81a3502a8901f0f.mp4"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa05f79dd867dc12dde0e34.jpg" alt="James at a recent expo"><div class="shade"></div><div class="play"></div><div class="label"><span>Click to watch</span>James at the expo</div></button>
+<!-- CLOSE -->
+<footer>
+  <div class="close">
+    <div class="wrap">
+      <p class="sign">The Barrel Sauna UK Team</p>
+      <p class="fine" style="margin-top:12px;">Barrel Sauna UK is a trading name of Thermal Living Limited. Company no. 17055364. Registered office: 14 Museum Place, Cardiff, CF10 3BH.</p>
     </div>
   </div>
-</section>
+  <img class="sigimg" src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a96e859fac7854efe0a2fdc.jpeg" width="1600" height="534" alt="Barrel Sauna UK. info@barrelsaunauk.com, +44 2920 676731, www.barrelsaunauk.com">
+</footer>
 
-<!-- 10 WHAT WE BUILD -->
-<section class="white">
-  <div class="wrap reveal">
-    <div class="kicker">Our range</div>
-    <h2>What we <span class="acc">build</span></h2>
-    <p class="lead">Everything below is handcrafted to order in the same workshop, by the same team.</p>
-    <div class="range">
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9b2fe280583b8e7062b397.png" alt="Barrel sauna"><div class="tab">Barrel saunas</div></div>
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a994bc9174710d6163e3c4b.png" alt="Hot tub"><div class="tab">Hot tubs</div></div>
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9948dc0ba3728cefed8a58.png" alt="Cold plunge"><div class="tab">Cold plunges</div></div>
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6abcacdef88ee1436cafbcda.png" alt="Mobile sauna"><div class="tab">Mobile saunas</div></div>
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa154a69416bfd5312819bc.jpg" alt="The Double Dipper"><div class="tab">The Double Dipper</div></div>
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa1597bd953a0128b482fe8.jpg" alt="Glamping pod"><div class="tab">Glamping pods</div></div>
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6a9c80a3ff1a50b732255b1c.png" alt="Shepherd's hut"><div class="tab">Shepherd's huts</div></div>
-      <div class="rcard"><img src="https://assets.cdn.filesafe.space/J378Bt0d7JvG2rXks3zo/media/6aa1585dbfc1456f8c80e600.jpg" alt="Outdoor shower"><div class="tab">Showers</div></div>
-    </div>
-    <div class="cta">
-      <div class="helper">Two minutes, and it's all yours
-        <svg viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7c15-1 25 7 27 24"/><path d="M23 25l10 11 9-13"/></svg>
-      </div>
-      <a class="btn green" href="https://www.barrelsaunauk.com/design-your-build">Design your build
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- 11 + 12 TRACKER AND DEPOSIT -->
-<section class="tintband" id="deposit">
-  <div class="wrap reveal">
-    <div class="center"><div class="kicker">Where you are right now</div></div>
-    <div class="tracker">
-      <div class="tstep on"><div class="dot">📄</div><b>Estimate received</b><span>You are here</span></div>
-      <div class="tstep"><div class="dot">💷</div><b>Pay deposit</b></div>
-      <div class="tstep"><div class="dot">🔨</div><b>Enter build queue</b></div>
-    </div>
-    <div class="deposit">
-      <div class="kicker">Ready to move forward?</div>
-      <h2>Secure your <span class="acc">place</span> in the order queue</h2>
-      <p class="lead" style="margin-left:auto;margin-right:auto">Your £500 deposit holds your place in the queue and comes straight off your total. Once you are in the queue, we give you an installation window for your build.</p>
-      <div class="cta" style="margin-top:10px">
-        <div class="helper">This is the bit that gets you next in line
-          <svg viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7c15-1 25 7 27 24"/><path d="M23 25l10 11 9-13"/></svg>
-        </div>
-        <a class="btn honeyring" href="https://www.barrelsaunauk.com/secure-your-build">Pay your £500 deposit
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <p class="fine">Your build price is plus VAT, shown separately on your itemised estimate. Delivery and installation sit on their own line under it.</p>
-      <p class="talk">If you would like to talk it through some more, you are always welcome to <a href="https://wa.me/447360274142">WhatsApp us</a>.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 13 QUESTIONS FIRST -->
-<section class="dark">
-  <div class="wrap reveal">
-    <div class="qbox" style="color:var(--ground)">
-      <div class="kicker">Here to help</div>
-      <h2 style="color:var(--deep)">Questions <span class="acc" style="color:var(--honey)">first</span>?</h2>
-      <p style="color:var(--ground)">Reply to your estimate email, call us or WhatsApp us, Monday to Friday, 9am to 6pm.</p>
-      <div class="contacts" style="color:var(--ground)">
-        Office <a href="tel:+442920676731">+44 2920 676731</a><br>
-        WhatsApp <a href="https://wa.me/447360274142">+44 7360 274142</a>
-      </div>
-      <div class="qbtns">
-        <a class="btn wa" href="https://wa.me/447360274142"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.1z"/></svg>WhatsApp us</a>
-      </div>
-      <div class="cta" style="margin-top:30px">
-        <div class="helper">Rather talk it through?
-          <svg viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7c15-1 25 7 27 24"/><path d="M23 25l10 11 9-13"/></svg>
-        </div>
-        <a class="btn green" href="https://www.barrelsaunauk.com/book-a-call-back">Book a call back</a>
-      </div>
-      <p class="signoff">Speak soon,<br>The Barrel Sauna UK team</p>
-    </div>
-  </div>
-</section>
-
-<!-- 14 MILLIE'S SIGNATURE -->
-<a class="signature" href="https://www.barrelsaunauk.com"><img src="https://files.leadconnectorhq.com/file/6a96e859fac7854efe0a2fdc/email-signature.jpeg" alt="Barrel Sauna UK, bespoke, made to order"></a>
-
-<div class="lb" id="lb"><button aria-label="Close">×</button><video controls playsinline></video></div>
-
+<dialog id="lb" aria-label="Video"><form method="dialog"><button class="btn">Close</button></form><video controls playsinline></video><p id="lbe" hidden>This video didn&#39;t load. <a target="_blank" rel="noopener">Open it in a new tab</a>.</p></dialog>
 <script>
 (function(){
-  var lb=document.getElementById('lb'),v=lb.querySelector('video');
-  document.querySelectorAll('.poster').forEach(function(p){
-    p.addEventListener('click',function(){v.src=p.getAttribute('data-video');lb.classList.add('open');v.play().catch(function(){});});
+  // Hero video. It stays on the photo for people who ask for less motion or are saving data.
+  var v=document.getElementById('hv'),b=document.getElementById('hp');
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.connection&&navigator.connection.saveData);
+  if(!calm){
+    v.src=v.dataset.src;
+    v.addEventListener('playing',function(){b.hidden=false;b.textContent='Pause video';});
+    v.addEventListener('pause',function(){b.textContent='Play video';});
+    b.addEventListener('click',function(){v.paused?v.play():v.pause();});
+    v.play().catch(function(){});
+  }
+  // Tap a cover to watch the video. Escape, the button or a tap outside closes it.
+  var lb=document.getElementById('lb'),p=lb.querySelector('video'),e=document.getElementById('lbe');
+  document.querySelectorAll('.vid').forEach(function(x){
+    x.addEventListener('click',function(){
+      e.hidden=true;e.querySelector('a').href=x.dataset.video;p.src=x.dataset.video;lb.showModal();p.play().catch(function(){});
+    });
   });
-  function close(){v.pause();v.removeAttribute('src');v.load();lb.classList.remove('open');}
-  lb.querySelector('button').addEventListener('click',close);
-  lb.addEventListener('click',function(e){if(e.target===lb)close();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-  var els=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
-    els.forEach(function(el){io.observe(el);});
-  } else {els.forEach(function(el){el.classList.add('in');});}
+  p.addEventListener('error',function(){if(p.getAttribute('src'))e.hidden=false;});
+  lb.addEventListener('click',function(ev){if(ev.target===lb)lb.close();});
+  lb.addEventListener('close',function(){p.pause();p.removeAttribute('src');p.load();});
 })();
 </script>
 </body>
